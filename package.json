@@ -1,0 +1,16 @@
+{
+  "name": "glyph-burst",
+  "version": "1.1.0",
+  "description": "Seeded generators for Suno's title, styles, exclude and lyrics boxes: unhinged genres, emotional soft-max, story pasta, steg-zws noise, encoded ASCII, Vibe Candy, zalgo, sigils and measures.",
+  "main": "index.js",
+  "bin": { "glyph-burst": "cli.js" },
+  "scripts": {
+    "test": "node test/smoke.js && node test/roundtrip.js && node test/library.js",
+    "library": "node cli.js --recipes ./library --count 4",
+    "canon": "python3 -I tools/pack_guide.py guide/softmax-sigils.txt guide/reggae-styles.txt canon.js"
+  },
+  "repository": { "type": "git", "url": "https://github.com/Farmer-Skot/Glyph-Burst-Library.git" },
+  "license": "GPL-3.0-or-later",
+  "engines": { "node": ">=18" },
+  "keywords": ["suno", "ai-music", "prompt", "generative", "unicode", "zalgo", "glyphs"]
+}

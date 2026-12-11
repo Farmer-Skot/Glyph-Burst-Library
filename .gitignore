@@ -1,0 +1,6 @@
+node_modules/
+# your private Master Guide canon pack: build it locally with `npm run canon`
+canon.js
+guide/
+# rolled burst files (regenerate with `npm run library`; manifest.json is the record)
+library/*/
